@@ -7,6 +7,7 @@ import cors from 'cors';
 import authRoutes from './routes/auth.routes.js';
 import marketplaceRoutes from './routes/marketplace.routes.js';
 import dismissedRoutes from './routes/dismissed.routes.js';
+import uploadRoutes from './routes/upload.routes.js';
 
 const app = express();
 
@@ -41,6 +42,7 @@ app.get('/', (req, res) => {
 app.use('/api/v1/auth', authRoutes);
 app.use('/api/v1/marketplaces', marketplaceRoutes);
 app.use('/api/v1/dismissed', dismissedRoutes);
+app.use('/api/v1/upload', uploadRoutes);
 
 
 export {app}
